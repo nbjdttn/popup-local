@@ -1,6 +1,6 @@
 {
   "city": "Manchester",
-  "updatedAt": "2026-11-30T20:31:57.020Z",
+  "updatedAt": "2026-12-02T05:02:02.355Z",
   "categories": [
     {
       "name": "Pop Mart",
@@ -61,7 +61,7 @@
   "feeds": {
     "popup": {
       "Pop Mart": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
           {
             "title": "特拉福德中心泡泡玛特黑五：精选商品五折＋满额送礼",
@@ -80,8 +80,22 @@
         ]
       },
       "Food": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
+          {
+            "title": "Matt & Phred's爵士圣诞派对：免费入场，买两杯饮品送整只披萨",
+            "brand": "Matt & Phred's 爵士酒吧",
+            "summary": "北区爵士酒吧Matt & Phred's举办免费圣诞爵士派对，由Dave Luvin乐队和多位曼城爵士歌手演出圣诞经典曲目。当晚全场都是欢乐时光，买两杯饮品就送一整只免费披萨。",
+            "location": "北区 Northern Quarter，64 Tib Street, M4 1LX",
+            "dates": "12月15日（周二）晚8点–11点",
+            "offer": "免费入场；买两杯饮品送一整只披萨",
+            "url": "https://manchesterwire.co.uk/guide/free-things-to-do-in-manchester-in-december-2026/",
+            "source": "Manchester Wire",
+            "interesting": true,
+            "ends": "2026-12-15",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
           {
             "title": "Dirty Martini 曼城店圣诞节日早午餐",
             "brand": "Dirty Martini",
@@ -825,20 +839,6 @@
             "lastSeen": "2026-11-13T15:42:37.275Z"
           },
           {
-            "title": "Manchester235 鸡尾酒买一送一（至11月30日）",
-            "brand": "Manchester235",
-            "summary": "Manchester235的鸡尾酒买一送一，11月30日截止。",
-            "location": "Manchester235（Great Northern）",
-            "dates": "11月30日截止",
-            "offer": "买一送一",
-            "url": "https://ilovemanchester.com/",
-            "source": "I Love Manchester",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-06T15:25:10.777Z",
-            "lastSeen": "2026-11-12T16:20:02.433Z"
-          },
-          {
             "title": "大厨Andrew Sheridan新店Counter Manchester开业",
             "brand": "Counter Manchester",
             "summary": "名厨Andrew Sheridan的新派餐厅Counter Manchester已于11月9日中午开业，现在可以订位。",
@@ -897,35 +897,63 @@
         ]
       },
       "Bubble tea & Coffee": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
           {
             "title": "Morrisons咖啡馆App免费热饮（部分账户）",
-            "brand": "Morrisons 莫里森超市咖啡馆",
-            "summary": "Morrisons More App部分账户收到免费热饮券，到店前在App里点'Activate'激活，然后在Morrisons咖啡馆领一杯免费热饮。曼城多家Morrisons都有咖啡馆可用。",
-            "location": "大曼城各Morrisons门店咖啡馆 Morrisons Cafe",
-            "dates": "即日起至12月10日",
+            "brand": "Morrisons",
+            "summary": "在Morrisons App里点“Activate”激活优惠后，到店可领一杯免费热饮，只限部分账户，12月10日截止。",
+            "location": "大曼彻斯特各Morrisons门店 Greater Manchester",
+            "dates": "12月10日截止",
             "offer": "免费热饮",
             "url": "https://www.hotukdeals.com/deals/morisson-cafe-free-hot-drink-via-app-slected-accounts-5051663",
             "source": "hotukdeals",
             "interesting": true,
             "ends": "2026-12-10",
             "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "麦当劳App消费满£1送免费McCafé咖啡",
-            "brand": "麦当劳 McDonald's McCafé",
-            "summary": "麦当劳App部分账户可在'Rewards & Offers'中领券，任意食品或饮品消费满£1就送一杯常规杯McCafé咖啡，到店自取和外卖都能用。",
-            "location": "大曼城各麦当劳门店 McDonald's",
-            "dates": "即日起至12月8日",
-            "offer": "满£1送免费咖啡",
+            "brand": "麦当劳 McDonald's",
+            "summary": "用App点任意餐饮满£1，送一杯普通杯McCafé咖啡，只限部分账户，12月8日截止。",
+            "location": "曼城各麦当劳门店 Manchester",
+            "dates": "12月8日截止",
+            "offer": "满£1送咖啡",
             "url": "https://www.hotukdeals.com/deals/get-a-free-regular-mccafe-coffee-when-you-spend-ps1-on-any-food-drink-via-app-selected-accounts-5046206",
             "source": "hotukdeals",
             "interesting": true,
             "ends": "2026-12-08",
             "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "SPAR圣诞节当天免费送Costa咖啡（无需消费）",
+            "brand": "SPAR / Costa",
+            "summary": "12月25日圣诞节当天，到参加活动的SPAR门店可免费领一杯咖啡，不用买东西。去之前先确认附近门店有没有参加。",
+            "location": "参加活动的SPAR门店",
+            "dates": "12月25日",
+            "offer": "免费咖啡",
+            "url": "https://www.hotukdeals.com/deals/free-costa-or-philpotts-coffee-at-237-participating-spar-stores-on-christmas-day-no-purchase-required-5037813",
+            "source": "hotukdeals",
+            "interesting": true,
+            "ends": "2026-12-25",
+            "firstSeen": "2026-11-27T17:40:14.466Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "今晚曼城大教堂市长圣诞颂歌音乐会：免费入场，会后有茶、咖啡和百果馅饼",
+            "brand": "曼彻斯特大教堂 Manchester Cathedral",
+            "summary": "市长主办的圣诞颂歌音乐会今晚7点开始，免费入场，曼城多个合唱团演出。音乐会后招待茶、咖啡和百果馅饼。",
+            "location": "曼彻斯特大教堂 Manchester Cathedral",
+            "dates": "12月2日 19:00",
+            "offer": "免费（会后茶点）",
+            "url": "https://manchesterwire.co.uk/guide/free-things-to-do-in-manchester-in-december-2026/",
+            "source": "Manchester Wire",
+            "interesting": true,
+            "ends": "2026-12-02",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "巴西咖啡品牌The Coffee即将在曼城开店",
@@ -939,20 +967,6 @@
             "interesting": true,
             "ends": "",
             "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "SPAR圣诞节当天免费送Costa咖啡（无需消费）",
-            "brand": "SPAR / Costa / Philpotts",
-            "summary": "12月25日圣诞节当天，全英237家参与活动的SPAR门店每人可免费领一杯Costa或Philpotts咖啡，不用消费，也不用券码。",
-            "location": "大曼城参与活动的SPAR门店",
-            "dates": "12月25日",
-            "offer": "免费咖啡",
-            "url": "https://www.hotukdeals.com/deals/free-costa-or-philpotts-coffee-at-237-participating-spar-stores-on-christmas-day-no-purchase-required-5037813",
-            "source": "hotukdeals",
-            "interesting": true,
-            "ends": "2026-12-25",
-            "firstSeen": "2026-11-27T17:40:14.466Z",
             "lastSeen": "2026-11-30T20:31:57.020Z"
           },
           {
@@ -1140,8 +1154,120 @@
         ]
       },
       "Beauty": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
+          {
+            "title": "Selfridges特拉福德店美妆之夜：12月3日晚限定送礼+定制服务",
+            "brand": "Selfridges 赛尔福里奇",
+            "summary": "Selfridges特拉福德店美妆之夜，12月3日晚上举行，有限定礼品和定制美妆服务。",
+            "location": "特拉福德中心 Selfridges Trafford Centre",
+            "dates": "12月3日晚",
+            "offer": "限定礼品",
+            "url": "https://www.selfridges.com/FR/en/stores/beauty-big-night-out-manchester-trafford/",
+            "source": "品牌官网",
+            "interesting": true,
+            "ends": "2026-12-03",
+            "firstSeen": "2026-11-29T16:32:16.139Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "美妆科学讲座：专家秘诀+现场演示",
+            "brand": "The Science Behind Beauty",
+            "summary": "美妆科学讲座，有专家分享和现场演示，12月3日（周四）16:00举行。",
+            "location": "曼彻斯特 1 Burton Place, Ellesmere Street",
+            "dates": "12月3日 16:00",
+            "offer": "",
+            "url": "https://www.eventbrite.co.uk/e/the-science-behind-beauty-expert-secrets-live-demonstrations-tickets-2003770507528",
+            "source": "Eventbrite",
+            "interesting": true,
+            "ends": "2026-12-03",
+            "firstSeen": "2026-11-30T20:31:57.020Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "节日焕肤：护肤+色彩搭配体验晚会",
+            "brand": "The B Beauty Salon",
+            "summary": "节日主题的护肤加色彩搭配体验晚会，12月3日（周四）18:00在Chorlton举行，门票快要停售。",
+            "location": "Chorlton The B Beauty Salon",
+            "dates": "12月3日 18:00",
+            "offer": "",
+            "url": "https://allevents.in/manchester/a-festive-glow-skin-and-colour-experience/200031017008640",
+            "source": "Allevents / Eventbrite",
+            "interesting": true,
+            "ends": "2026-12-03",
+            "firstSeen": "2026-11-25T18:12:43.741Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "A Touch of ELEMIS护肤活动（Cheadle John Lewis）",
+            "brand": "ELEMIS",
+            "summary": "ELEMIS护肤体验活动，12月10日12:30在John Lewis Cheadle店举行。",
+            "location": "Cheadle John Lewis",
+            "dates": "12月10日 12:30",
+            "offer": "",
+            "url": "https://www.eventbrite.co.uk/e/a-touch-of-elemis-tickets-2004058103736",
+            "source": "Eventbrite",
+            "interesting": false,
+            "ends": "2026-12-10",
+            "firstSeen": "2026-11-30T20:31:57.020Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "芭比波朗Bobbi Brown彩妆大师课",
+            "brand": "芭比波朗 Bobbi Brown",
+            "summary": "Bobbi Brown彩妆大师课，12月15日18:00在John Lewis Cheadle店举行。",
+            "location": "Cheadle John Lewis",
+            "dates": "12月15日 18:00",
+            "offer": "",
+            "url": "https://www.eventbrite.co.uk/e/bobbi-brown-makeup-masterclass-tickets-1996089516477",
+            "source": "Eventbrite",
+            "interesting": false,
+            "ends": "2026-12-15",
+            "firstSeen": "2026-11-30T20:31:57.020Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "DCYPHER粉底免费试色配色（特拉福德John Lewis）",
+            "brand": "DCYPHER",
+            "summary": "在特拉福德中心John Lewis免费试粉底、配色号，从12月3日起有很多场次可以预约。",
+            "location": "特拉福德中心 John Lewis Trafford Centre",
+            "dates": "12月3日起，多场次",
+            "offer": "免费",
+            "url": "https://www.eventbrite.co.uk/e/dcypher-beauty-foundation-fitting-john-lewis-manchester-trafford-centre-tickets-2004516962194",
+            "source": "Eventbrite",
+            "interesting": false,
+            "ends": "",
+            "firstSeen": "2026-11-30T20:31:57.020Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "BONDED睫毛预约体验（特拉福德John Lewis）",
+            "brand": "BONDED",
+            "summary": "John Lewis Beauty Concierge的BONDED睫毛体验，可以预约，从12月3日起有很多场次。",
+            "location": "特拉福德中心 John Lewis Trafford Centre (Stretford)",
+            "dates": "12月3日起，多场次",
+            "offer": "",
+            "url": "https://www.eventbrite.co.uk/e/the-beauty-concierge-lash-fitting-appointment-with-bonded-tickets-2004968574980",
+            "source": "Eventbrite",
+            "interesting": false,
+            "ends": "",
+            "firstSeen": "2026-11-30T20:31:57.020Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Selfridges市中心店12月美妆工作坊：Pat McGrath节日大师课",
+            "brand": "Selfridges × Pat McGrath",
+            "summary": "Selfridges市中心Exchange Square店12月的美妆工作坊系列，其中有Pat McGrath节日大师课。",
+            "location": "市中心 Selfridges Exchange Square",
+            "dates": "12月",
+            "offer": "",
+            "url": "https://www.selfridges.com/GB/en/stores/beauty-workshop-series-december-manchester-exchange-square/",
+            "source": "品牌官网",
+            "interesting": false,
+            "ends": "",
+            "firstSeen": "2026-11-30T20:31:57.020Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
           {
             "title": "Penhaligon's潘海利根Halefti香水免费领",
             "brand": "潘海利根 Penhaligon's",
@@ -1171,90 +1297,6 @@
             "lastSeen": "2026-11-30T20:31:57.020Z"
           },
           {
-            "title": "Selfridges市中心店12月美妆工作坊：Pat McGrath节日大师课",
-            "brand": "Selfridges × Pat McGrath Labs",
-            "summary": "Selfridges市中心店12月办美妆工作坊。Pat McGrath首席化妆师Ivan会开节日大师课，介绍新的Gilded Nirvana系列和Selfridges独家Gold 001金色颜料。票价£15，具体场次和兑换规则请看官网。",
-            "location": "Selfridges曼城市中心店 Exchange Square",
-            "dates": "12月（具体场次见官网）",
-            "offer": "门票£15",
-            "url": "https://www.selfridges.com/GB/en/stores/beauty-workshop-series-december-manchester-exchange-square/",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "DCYPHER粉底免费试色配色（特拉福德John Lewis）",
-            "brand": "DCYPHER Beauty × John Lewis",
-            "summary": "DCYPHER Beauty在John Lewis特拉福德店开放粉底试色预约，12月1日中午开始，有很多场可以选，在Eventbrite预约。",
-            "location": "特拉福德中心John Lewis Trafford Centre",
-            "dates": "12月1日起多场",
-            "offer": "",
-            "url": "https://www.eventbrite.co.uk/e/dcypher-beauty-foundation-fitting-john-lewis-manchester-trafford-centre-tickets-2004516962194",
-            "source": "Eventbrite",
-            "interesting": false,
-            "ends": "",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "美妆科学讲座：专家秘诀+现场演示",
-            "brand": "The Science Behind Beauty",
-            "summary": "曼城市中心有一场美妆科学活动，专家分享美妆心得并现场演示，在Eventbrite报名。",
-            "location": "曼城 1 Burton Pl, Ellesmere St",
-            "dates": "12月3日（周四）16:00",
-            "offer": "",
-            "url": "https://www.eventbrite.co.uk/e/the-science-behind-beauty-expert-secrets-live-demonstrations-tickets-2003770507528",
-            "source": "Eventbrite",
-            "interesting": true,
-            "ends": "2026-12-03",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "BONDED睫毛预约体验（特拉福德John Lewis）",
-            "brand": "BONDED × John Lewis Beauty Concierge",
-            "summary": "John Lewis特拉福德店的美妆礼宾服务推出BONDED睫毛预约，12月2日开始，有很多时段可选。",
-            "location": "特拉福德中心John Lewis（Stretford）",
-            "dates": "12月2日起多场",
-            "offer": "",
-            "url": "https://www.eventbrite.co.uk/e/the-beauty-concierge-lash-fitting-appointment-with-bonded-tickets-2004968574980",
-            "source": "Eventbrite",
-            "interesting": false,
-            "ends": "",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "A Touch of ELEMIS护肤活动（Cheadle John Lewis）",
-            "brand": "艾丽美 ELEMIS × John Lewis",
-            "summary": "ELEMIS在John Lewis Cheadle店办护肤体验活动，需在Eventbrite预约。",
-            "location": "John Lewis Cheadle（斯托克波特 Stockport）",
-            "dates": "12月10日 12:30",
-            "offer": "",
-            "url": "https://www.eventbrite.co.uk/e/a-touch-of-elemis-tickets-2004058103736",
-            "source": "Eventbrite",
-            "interesting": true,
-            "ends": "2026-12-10",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "芭比波朗Bobbi Brown彩妆大师课",
-            "brand": "芭比波朗 Bobbi Brown × John Lewis",
-            "summary": "Bobbi Brown在John Lewis Cheadle店开晚间彩妆大师课，需在Eventbrite预约。",
-            "location": "John Lewis Cheadle（斯托克波特 Stockport）",
-            "dates": "12月15日 18:00",
-            "offer": "",
-            "url": "https://www.eventbrite.co.uk/e/bobbi-brown-makeup-masterclass-tickets-1996089516477",
-            "source": "Eventbrite",
-            "interesting": true,
-            "ends": "2026-12-15",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
             "title": "倩碧Clinique门店免费美妆护肤服务",
             "brand": "倩碧 Clinique",
             "summary": "倩碧提供免费的门店美妆服务，包括皮肤科研发的护肤方案等，预约后去曼城有倩碧柜台的门店体验。",
@@ -1267,20 +1309,6 @@
             "ends": "",
             "firstSeen": "2026-11-30T20:31:57.020Z",
             "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "Selfridges特拉福德店美妆之夜：12月3日晚限定送礼+定制服务",
-            "brand": "Selfridges 塞尔福里奇",
-            "summary": "12月3日晚5点到10点，Selfridges特拉福德店地下一层美妆区办“Beauty's Big Night Out”。各大美妆品牌有独家满额赠礼和定制服务，还有新品体验、专家咨询，现场有合唱团和DJ表演。",
-            "location": "特拉福德中心 Selfridges 美妆区地下一层 Selfridges Manchester Trafford, Trafford Centre",
-            "dates": "12月3日 17:00–22:00",
-            "offer": "品牌独家满额赠礼",
-            "url": "https://www.selfridges.com/FR/en/stores/beauty-big-night-out-manchester-trafford/",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-03",
-            "firstSeen": "2026-11-29T16:32:16.139Z",
-            "lastSeen": "2026-11-29T16:32:16.139Z"
           },
           {
             "title": "Boots网络周末：护肤护发用码SAVE22享78折，高端美妆最高65折",
@@ -1297,20 +1325,6 @@
             "lastSeen": "2026-11-29T16:32:16.139Z"
           },
           {
-            "title": "Superdrug网络星期一：韩妆最高六折，黑五优惠延长到12月1日",
-            "brand": "Superdrug",
-            "summary": "Superdrug的“Mega Cyber Monday”是11月30日，黑五优惠持续到12月1日（周二）。Beauty of Joseon、Medicube等部分韩国护肤品最多打六折（仅限网购）；部分香水最多省60%；理肤泉、薇姿用码BLACKFRIDAY5可再减5%。",
-            "location": "",
-            "dates": "11月30日网络星期一；黑五优惠到12月1日",
-            "offer": "韩妆最高六折；香水最多省60%",
-            "url": "https://www.superdrug.com/cyber-monday/c/cyber-monday",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-29T16:32:16.139Z",
-            "lastSeen": "2026-11-29T16:32:16.139Z"
-          },
-          {
             "title": "Space NK × Charlotte Tilbury节日活动：满£65送限定迷你化妆包",
             "brand": "Space NK × Charlotte Tilbury",
             "summary": "12月13日11点到17点，在Space NK买Charlotte Tilbury满£65送一个独家迷你化妆包，送完为止。官网没写哪些门店参加，去曼城门店（如特拉福德中心店）前最好先问一下。",
@@ -1323,34 +1337,6 @@
             "ends": "2026-12-13",
             "firstSeen": "2026-11-29T16:32:16.139Z",
             "lastSeen": "2026-11-29T16:32:16.139Z"
-          },
-          {
-            "title": "Superdrug黑五大促明天开始，门店和网上都有",
-            "brand": "Superdrug",
-            "summary": "Superdrug黑五活动正在进行，门店和网上都能用，部分彩妆最高七折，护肤、美发、礼盒也有优惠，活动到12月1日结束。",
-            "location": "Superdrug曼城各门店（如阿戴尔购物中心 Manchester Arndale）",
-            "dates": "11月4日–12月1日",
-            "offer": "彩妆最高七折",
-            "url": "https://www.superdrug.com/black-friday",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-03T15:29:55.060Z",
-            "lastSeen": "2026-11-27T17:40:14.466Z"
-          },
-          {
-            "title": "Superdrug黑五香水：部分香水最高四折",
-            "brand": "Superdrug",
-            "summary": "Superdrug黑五活动中部分女香和男香最高减60%，门店和网上都能买，卖完就没了，活动到12月1日结束。",
-            "location": "Superdrug曼城各门店（如阿戴尔购物中心 Manchester Arndale）",
-            "dates": "11月4日–12月1日",
-            "offer": "部分香水最高四折",
-            "url": "https://www.superdrug.com/black-friday-fragrance-deals/c/black-friday-fragrance-deals",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-27T17:40:14.466Z",
-            "lastSeen": "2026-11-27T17:40:14.466Z"
           },
           {
             "title": "Boots黑五：高端美妆满£90用码FREEGIFT送Fenty Skin正装爽肤精华",
@@ -1423,20 +1409,6 @@
             "lastSeen": "2026-11-25T18:12:43.741Z"
           },
           {
-            "title": "节日焕肤：护肤+色彩搭配体验晚会",
-            "brand": "B Beauty",
-            "summary": "小型护肤和色彩搭配体验晚会，由B Beauty的Phoebe和一位合作者一起办，主题是好好照顾自己。",
-            "location": "The b beauty salon, 40 Longford Road（Chorlton/Stretford一带）",
-            "dates": "12月3日 18:00–20:00",
-            "offer": "",
-            "url": "https://allevents.in/manchester/a-festive-glow-skin-and-colour-experience/200031017008640",
-            "source": "Allevents",
-            "interesting": false,
-            "ends": "2026-12-03",
-            "firstSeen": "2026-11-25T18:12:43.741Z",
-            "lastSeen": "2026-11-25T18:12:43.741Z"
-          },
-          {
             "title": "Sensai润唇精华免费领",
             "brand": "Sensai",
             "summary": "LatestFreeStuff本月新上了Sensai润唇精华的免费领取活动，按页面上的步骤线上领取，数量有限，先到先得。",
@@ -1449,20 +1421,6 @@
             "ends": "",
             "firstSeen": "2026-11-25T18:12:43.741Z",
             "lastSeen": "2026-11-25T18:12:43.741Z"
-          },
-          {
-            "title": "Pureseoul韩妆黑五：全场最高七折，会员满额送礼",
-            "brand": "Pureseoul",
-            "summary": "特拉福德中心的Pureseoul韩妆店有黑五活动。11月20日至26日全场八五折，会员消费满£100送礼品；11月27日至30日全场最低七折，会员消费满£100或£150以上送专属礼品。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月20日–26日八五折；11月27日–30日最低七折",
-            "offer": "全场最低七折，会员满额送礼",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-24T19:07:17.001Z",
-            "lastSeen": "2026-11-24T19:07:17.001Z"
           },
           {
             "title": "Boots黑五促销已经开始",
@@ -1715,37 +1673,123 @@
             "ends": "",
             "firstSeen": "2026-11-04T15:48:26.033Z",
             "lastSeen": "2026-11-04T15:48:26.033Z"
-          },
-          {
-            "title": "Palmer's香草梦幻餐厅快闪今天在特拉福德中心",
-            "brand": "Palmer's 帕玛氏",
-            "summary": "Palmer's第二次在特拉福德中心办复古美式餐厅风格的快闪，庆祝 Tahitian Vanilla 香草身体和护发系列扩充上新。今天开放，时间是上午11点到晚上9点。Eventbrite 上可以免费报名，页面显示“快满了”。",
-            "location": "特拉福德中心 The Trafford Centre, Stretford",
-            "dates": "10月31日（今天）11:00–21:00",
-            "offer": "免费入场（Eventbrite 报名）",
-            "url": "https://www.retailgazette.co.uk/blog/2026/10/palmers-pop-up-manchester/",
-            "source": "Retail Gazette / Eventbrite",
-            "interesting": true,
-            "firstSeen": "2026-10-31T20:58:42.001Z"
           }
         ]
       },
       "Fashion": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
+          {
+            "title": "WAWWA 北角快闪店转为常驻门店",
+            "brand": "WAWWA",
+            "summary": "曼城本地手工可持续服装品牌 WAWWA 的快闪店因反响好已转为常驻门店，位于北角 75 Tib Street，周四至周日营业，可现场试穿手工衣服和包包。",
+            "location": "北角 Northern Quarter，75 Tib Street",
+            "dates": "现已开放，每周四至周日营业",
+            "offer": "",
+            "url": "https://goodonyou.eco/sustainable-fashion-news-december-2026/",
+            "source": "Good On You / 品牌官网",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "H&M 特拉福德中心新概念店开业（含 H&M HOME）",
+            "brand": "H&M",
+            "summary": "H&M 特拉福德中心新概念店已开业，官方称是英国首家采用定制店内设计的门店，并新增 H&M HOME 家居区，店内可回收任何品牌的旧衣物。",
+            "location": "特拉福德中心 Trafford Centre，Peel Avenue",
+            "dates": "已开业",
+            "offer": "",
+            "url": "https://traffordcentre.co.uk/shop/hm",
+            "source": "特拉福德中心官网",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "The White Closet 婚纱样品特卖 THE SAMPLE EVENT，低至三折",
+            "brand": "The White Closet",
+            "summary": "The White Closet 曼城店举办设计师婚纱样品特卖，最高七折优惠（低至三折），品牌包括 Vivienne Westwood、KYHA Bride 等，需预约。",
+            "location": "The White Closet 曼城店",
+            "dates": "12月2日–5日",
+            "offer": "低至三折",
+            "url": "https://www.thewhitecloset.co.uk/events/manchester-wedding-dress-sample-sale-december-2026",
+            "source": "品牌官网",
+            "interesting": true,
+            "ends": "2026-12-05",
+            "firstSeen": "2026-11-28T16:25:56.038Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Porsche NOW 快闪登陆 Spinningfields，12月3–4日有 Sylk 古着快闪",
+            "brand": "Porsche NOW / Sylk Vintage",
+            "summary": "Porsche NOW 在 Spinningfields 的 Department XYZ 开设体验式快闪，其间有 Sylk 古着服装快闪，12月5日以 Sofar Sounds 闭幕派对收尾。",
+            "location": "斯宾宁菲尔德 Spinningfields，Department XYZ",
+            "dates": "至12月5日",
+            "offer": "",
+            "url": "https://365retail.co.uk/porsche-now-manchester-spinningfields/",
+            "source": "365Retail",
+            "interesting": true,
+            "ends": "2026-12-05",
+            "firstSeen": "2026-11-25T18:12:43.741Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
           {
             "title": "Mellow Clo 年度样品特卖，连续三天",
             "brand": "Mellow Clo",
-            "summary": "曼城本地户外服饰品牌 Mellow Clo 举办年度样品特卖，人气款和从未发售的样品都打折出售。周五、周六10:00–18:00，周日12:00–16:00；去年人很多，建议早点去。",
-            "location": "北角 Altogether Otherwise（6-10 Hanover St, M4 4BB）",
-            "dates": "12月4日–6日",
-            "offer": "样品折扣价",
+            "summary": "Mellow Clo 年度样品特卖在北角 Altogether Otherwise 举行，12月4日开始。",
+            "location": "北角 Altogether Otherwise，6-10 Hanover St, M4 4BB",
+            "dates": "12月4日起",
+            "offer": "",
             "url": "https://www.manchestersfinest.com/events/mellow-clos-annual-sample-sale/",
             "source": "Manchester's Finest",
             "interesting": true,
-            "ends": "2026-12-06",
+            "ends": "",
             "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Collector's Club 复古休闲风 Archive 服饰特卖＋体验活动",
+            "brand": "Collector's Club / Known Source",
+            "summary": "英国 Archive 休闲风服饰特卖与体验活动，12月6日（周日）在维多利亚浴场举办。",
+            "location": "维多利亚浴场 Victoria Baths",
+            "dates": "12月6日",
+            "offer": "",
+            "url": "https://www.eventbrite.co.uk/e/collectors-club-archive-casuals-fashion-sale-experience-manchester-tickets-2004369513170?aff=ebdssbdestsearch",
+            "source": "Eventbrite",
+            "interesting": true,
+            "ends": "2026-12-06",
+            "firstSeen": "2026-11-12T16:20:02.433Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "CATCH Market 90s & Y2K 古着市集＋旧衣交换",
+            "brand": "CATCH Market",
+            "summary": "上千件90年代和Y2K古着，包括 Stussy、Palace、Nike、Miss Sixty 等品牌，12月13日在 Cambridge Street 举办。",
+            "location": "曼城市中心 Cambridge Street",
+            "dates": "12月13日",
+            "offer": "",
+            "url": "https://www.eventbrite.com/e/catch-market-manchester-90s-y2k-vintage-fashion-market-clothes-swap-tickets-1999784992746?aff=ebdssbdestsearch",
+            "source": "Eventbrite",
+            "interesting": true,
+            "ends": "2026-12-13",
+            "firstSeen": "2026-11-16T17:29:47.021Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Renew 二手好物快闪市集（特拉福德）",
+            "brand": "Recycle for Greater Manchester Renew",
+            "summary": "Renew Hub 特拉福德不定期举办二手好物快闪市集，Cobden Street 新快闪店也已营业。",
+            "location": "特拉福德 Renew Hub；Cobden Street",
+            "dates": "持续进行",
+            "offer": "",
+            "url": "https://recycleforgreatermanchester.com/renew-popup-shops/",
+            "source": "品牌官网",
+            "interesting": false,
+            "ends": "",
+            "firstSeen": "2026-11-02T17:28:43.411Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "Astrid & Miyu 曼城店 Sip & Shop 专属折扣＋小惊喜",
@@ -1776,48 +1820,6 @@
             "lastSeen": "2026-11-30T20:31:57.020Z"
           },
           {
-            "title": "The White Closet 婚纱样品特卖 THE SAMPLE EVENT，低至三折",
-            "brand": "The White Closet",
-            "summary": "婚纱店 The White Closet 曼城店办样品特卖，设计师婚纱最高打三折，现在可以预约。",
-            "location": "The White Closet 曼城店",
-            "dates": "12月2日–5日",
-            "offer": "低至三折",
-            "url": "https://www.thewhitecloset.co.uk/events/manchester-wedding-dress-sample-sale-december-2026",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-05",
-            "firstSeen": "2026-11-28T16:25:56.038Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "Porsche NOW 快闪登陆 Spinningfields，12月3–4日有 Sylk 古着快闪",
-            "brand": "Porsche NOW × Sylk Vintage",
-            "summary": "保时捷 Porsche NOW 快闪空间还在开，后面安排有 Sylk 古着服饰快闪，12月5日举办闭幕派对。",
-            "location": "斯宾宁菲尔兹 Spinningfields",
-            "dates": "12月3日–4日（古着快闪）",
-            "offer": "",
-            "url": "https://365retail.co.uk/porsche-now-manchester-spinningfields/",
-            "source": "365retail",
-            "interesting": true,
-            "ends": "2026-12-04",
-            "firstSeen": "2026-11-25T18:12:43.741Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "Collector's Club 复古休闲风 Archive 服饰特卖＋体验活动",
-            "brand": "Collector's Club",
-            "summary": "Archive 风格复古休闲服饰特卖加体验活动，地点在维多利亚浴场。",
-            "location": "维多利亚浴场 Victoria Baths",
-            "dates": "12月6日（周日）",
-            "offer": "",
-            "url": "https://www.eventbrite.co.uk/e/collectors-club-archive-casuals-fashion-sale-experience-manchester-tickets-2004369513170?aff=ebdssbdestsearch",
-            "source": "Eventbrite",
-            "interesting": true,
-            "ends": "2026-12-06",
-            "firstSeen": "2026-11-12T16:20:02.433Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
             "title": "曼城时髦女生衣橱清仓特卖 The Manchester Wardrobe Edit",
             "brand": "The Manchester Wardrobe",
             "summary": "女生衣橱清仓特卖，本周日11点开始。",
@@ -1842,20 +1844,6 @@
             "source": "Eventbrite",
             "interesting": true,
             "ends": "2026-12-12",
-            "firstSeen": "2026-11-16T17:29:47.021Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "CATCH Market 90s & Y2K 古着市集＋旧衣交换",
-            "brand": "CATCH Market",
-            "summary": "90年代和Y2K风格古着市集，现场还有旧衣交换。",
-            "location": "休姆 Trinity Sports Centre（Hulme）",
-            "dates": "12月13日 11:00起",
-            "offer": "",
-            "url": "https://www.eventbrite.com/e/catch-market-manchester-90s-y2k-vintage-fashion-market-clothes-swap-tickets-1999784992746?aff=ebdssbdestsearch",
-            "source": "Eventbrite",
-            "interesting": false,
-            "ends": "2026-12-13",
             "firstSeen": "2026-11-16T17:29:47.021Z",
             "lastSeen": "2026-11-30T20:31:57.020Z"
           },
@@ -1900,20 +1888,6 @@
             "ends": "",
             "firstSeen": "2026-11-27T17:40:14.466Z",
             "lastSeen": "2026-11-29T16:32:16.139Z"
-          },
-          {
-            "title": "Renew 二手好物快闪市集（特拉福德）",
-            "brand": "Recycle for Greater Manchester – Renew",
-            "summary": "大曼城回收机构 Renew 在特拉福德的 Renew Hub 不定期办二手快闪市集，Cobden Street 的快闪店也在营业，能淘到便宜二手货。",
-            "location": "特拉福德 Renew Hub, Trafford；Cobden Street 快闪店",
-            "dates": "定期举办，具体场次见官网",
-            "offer": "",
-            "url": "https://recycleforgreatermanchester.com/renew-popup-shops/",
-            "source": "品牌官网",
-            "interesting": false,
-            "ends": "",
-            "firstSeen": "2026-11-02T17:28:43.411Z",
-            "lastSeen": "2026-11-24T19:07:17.001Z"
           },
           {
             "title": "曼城球会新旗舰店 Medlock Square 开业",
@@ -1972,20 +1946,6 @@
             "lastSeen": "2026-11-19T16:50:17.883Z"
           },
           {
-            "title": "Steranko 买手店 Burton Road 开店35周年",
-            "brand": "Steranko",
-            "summary": "西迪兹伯里的独立买手店 Steranko 将在12月1日庆祝在 Burton Road 开店35周年，店里有 Gramicci、YMC、Folk 等男女装品牌，具体庆祝活动还没公布。",
-            "location": "西迪兹伯里 Burton Road, West Didsbury",
-            "dates": "12月1日",
-            "offer": "",
-            "url": "https://www.steranko.co.uk/",
-            "source": "品牌官网",
-            "interesting": false,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-19T16:50:17.883Z",
-            "lastSeen": "2026-11-19T16:50:17.883Z"
-          },
-          {
             "title": "Etnia Barcelona 眼镜品牌专场活动（STOTTS 厄姆斯顿店）",
             "brand": "Etnia Barcelona × STOTTS",
             "summary": "西班牙设计师眼镜品牌 Etnia Barcelona 在 STOTTS 眼镜店办品牌专场活动，可以集中试戴新款镜框。活动从11月28日开始，一共有好几个场次；斯温顿 Swinton、昂斯沃思 Unsworth 门店在12月也有场次。",
@@ -2040,73 +2000,61 @@
             "ends": "",
             "firstSeen": "2026-11-04T15:48:26.033Z",
             "lastSeen": "2026-11-04T15:48:26.033Z"
-          },
-          {
-            "title": "户外品牌样品及瑕疵品特卖（Mountain Equipment等）",
-            "brand": "Mountain Equipment / Sprayway / Ronhill",
-            "summary": "一天限定的快闪特卖，有样品、原型、二手和修补过的衣服，适合买冲锋衣和羽绒服过冬。",
-            "location": "斯泰利布里奇凯尔特足球俱乐部 Stalybridge Celtic Football Club, Stalybridge",
-            "dates": "11月7日（周六）",
-            "offer": "样品及瑕疵品特价",
-            "url": "https://www.eventbrite.co.uk/e/sample-seconds-sale-mountain-equipment-sprayway-ronhill-more-tickets-2001160370538?aff=ebdssbdestsearch",
-            "source": "Eventbrite",
-            "interesting": true,
-            "firstSeen": "2026-10-31T20:58:42.001Z"
           }
         ]
       },
       "Toys & Collectibles": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
           {
-            "title": "Kenji特拉福德中心黑五：精选盲盒买一送一+£5毛绒公仔",
-            "brand": "Kenji",
-            "summary": "Kenji黑五活动：精选毛绒公仔每个£5；精选盲盒买一送一（价低的一件免费）。今天是最后一天。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月27日–30日",
-            "offer": "精选盲盒买一送一；精选毛绒£5",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
+            "title": "Bluey布鲁伊圣诞主题体验登陆特拉福德中心（免费需预约）",
+            "brand": "Bluey 布鲁伊 / BBC Studios",
+            "summary": "BBC Studios把「Bluey's Aussie Christmas」圣诞体验搬进特拉福德中心，可以走进Bluey一家的房子和院子拍照，免费参加但需要提前在网上预约。适合喜欢Bluey周边、带小朋友打卡的人。",
+            "location": "特拉福德中心 Trafford Centre 东方美食广场 The Orient Food Court",
+            "dates": "11月27日–12月6日，周一至周六10:00–17:00，周日12:00–17:00",
+            "offer": "免费（需预约）",
+            "url": "https://www.toysnplaythings.media/blueys-aussie-christmas-jingles-into-the-trafford-centre/",
+            "source": "Toys n Playthings 行业媒体 / 特拉福德中心官网",
             "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-24T19:07:17.001Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "名创优品特拉福德中心黑五五折（11月27–30日）",
-            "brand": "名创优品 MINISO",
-            "summary": "名创优品特拉福德中心店黑五五折，部分商品除外。今天是最后一天。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月27日–30日",
-            "offer": "五折（部分除外）",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-20T16:25:13.091Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "泡泡玛特特拉福德中心黑五：精选商品五折+满额赠礼",
-            "brand": "泡泡玛特 Pop Mart",
-            "summary": "泡泡玛特精选商品五折；满£25时精选Mix IP商品五折；消费满£45/£65/£95/£120可领特别赠礼。今天是最后一天。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月13日–30日",
-            "offer": "精选五折+满额赠礼",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-20T16:25:13.091Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "ends": "2026-12-06",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           }
         ]
       }
     },
     "deal": {
       "Pop Mart": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
+          {
+            "title": "John Lewis限时Drop Shop：泡泡玛特Hot Pot欧洲独家系列12月5日发售",
+            "brand": "泡泡玛特 Pop Mart × John Lewis",
+            "summary": "John Lewis推出限时Drop Shop，6个品牌各出独家限定款，售完不补货。泡泡玛特这次是Hot Pot系列欧洲独家收藏品，12月5日（周六）发售，店内营业时间10am–9pm，起价£21。新闻稿没说明哪些门店参与，去曼彻斯特店（Exchange Square）之前最好先确认。",
+            "location": "",
+            "dates": "12月5日（周六）发售，售完即止",
+            "offer": "限定发售，起价£21",
+            "url": "https://www.johnlewispartnership.co.uk/media-centre/latest-news/2026/23977",
+            "source": "品牌官网",
+            "interesting": true,
+            "ends": "2026-12-05",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "泡泡玛特英国官网特惠专区：精选商品最高七折",
+            "brand": "泡泡玛特 Pop Mart",
+            "summary": "泡泡玛特英国官网特惠专区还在，精选商品最高打七折，标价已经是折后价，限时供应，卖完为止。",
+            "location": "",
+            "dates": "限时，售完即止",
+            "offer": "最高七折",
+            "url": "https://www.popmart.com/gb/collections/special-offers/b332d3f9-4ceb-4ab1-ad58-a21e5df72935",
+            "source": "品牌官网",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-11-04T15:48:26.033Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
           {
             "title": "特拉福德中心泡泡玛特黑五：精选五折+满额送礼",
             "brand": "泡泡玛特 Pop Mart",
@@ -2136,20 +2084,6 @@
             "lastSeen": "2026-11-28T16:25:56.038Z"
           },
           {
-            "title": "特拉福德中心KENJI黑五：精选盲盒买一送一、毛绒玩具£5",
-            "brand": "KENJI（非泡泡玛特，同类盲盒潮玩）",
-            "summary": "这家不是泡泡玛特，是同在特拉福德中心的潮玩店KENJI，卖的也是盲盒，所以放进来供参考。11月27日–30日黑五期间，精选盲盒买一送一（较便宜的一件免费），精选毛绒玩具每只£5。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月27日–30日",
-            "offer": "精选盲盒买一送一；精选毛绒£5",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-28T16:25:56.038Z",
-            "lastSeen": "2026-11-28T16:25:56.038Z"
-          },
-          {
             "title": "泡泡玛特英国官网黑五优惠码POPBF2026：精选五折+赠品",
             "brand": "泡泡玛特 Pop Mart",
             "summary": "泡泡玛特英国官网黑五专区页面写明：结账时输入优惠码POPBF2026，精选商品打五折，另送赠品（页面写的是价值最高€54，币种可能有误）。截止日期页面没写，建议尽快下单。",
@@ -2162,20 +2096,6 @@
             "ends": "",
             "firstSeen": "2026-11-27T17:40:14.466Z",
             "lastSeen": "2026-11-27T17:40:14.466Z"
-          },
-          {
-            "title": "泡泡玛特英国官网特惠专区：精选商品最高七折",
-            "brand": "泡泡玛特 Pop Mart",
-            "summary": "泡泡玛特英国官网的特惠专区页面仍然在线，精选商品打折。",
-            "location": "",
-            "dates": "",
-            "offer": "最高七折",
-            "url": "https://www.popmart.com/gb/collections/special-offers/b332d3f9-4ceb-4ab1-ad58-a21e5df72935",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "",
-            "firstSeen": "2026-11-04T15:48:26.033Z",
-            "lastSeen": "2026-11-26T17:54:42.061Z"
           },
           {
             "title": "泡泡玛特英国官网八折专区",
@@ -2194,8 +2114,22 @@
         ]
       },
       "Food": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
+          {
+            "title": "索尔福德咖啡馆为100多人免费做圣诞大餐",
+            "brand": "索尔福德本地咖啡馆（Salford）",
+            "summary": "索尔福德一家咖啡馆将为100多人免费烹制圣诞晚餐，为的是陪伴圣诞节独自过节的人、缓解孤独。具体店名、日期和报名方式要打开原文核实。",
+            "location": "索尔福德 Salford",
+            "dates": "圣诞期间（具体日期未知）",
+            "offer": "免费圣诞大餐",
+            "url": "https://www.ratednews.com/article/salford-cafe-cooking-free-christmas-dinners-for-more-than-10-5bce87d7",
+            "source": "曼彻斯特晚报（转载）",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
           {
             "title": "Matt & Phred's圣诞爵士派对：买两杯饮品送整张披萨",
             "brand": "Matt & Phred's 爵士俱乐部",
@@ -2561,20 +2495,6 @@
             "lastSeen": "2026-11-28T16:25:56.038Z"
           },
           {
-            "title": "Chopstix黑五小盒饭2.99镑，用App每盒减2镑",
-            "brand": "Chopstix",
-            "summary": "今天黑五（11月27日）任意小盒饭只要2.99镑；11月23日至30日用Chopstix App点常规盒、大盒各减2镑；11月30日网络星期一消费满15镑打八折。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月23日–30日（2.99镑小盒仅限11月27日）",
-            "offer": "小盒2.99镑／App每盒减2镑",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-26T17:54:42.061Z",
-            "lastSeen": "2026-11-27T17:40:14.466Z"
-          },
-          {
             "title": "Nichi黑五：中式双层爆款汉堡买一送一",
             "brand": "Nichi",
             "summary": "Nichi的爆款中式双层汉堡（烤鸡、海鲜酱、葱丝加招牌酱）买一送一，是特拉福德中心黑五活动之一。",
@@ -2603,20 +2523,6 @@
             "lastSeen": "2026-11-27T17:40:14.466Z"
           },
           {
-            "title": "Confidentials App黑五餐厅优惠：最高三折",
-            "brand": "Confidentials App",
-            "summary": "在Confidentials App上可以买到曼城等地多家餐厅的黑五优惠，最高减70%。活动11月20日开始，到11月30日结束。",
-            "location": "曼彻斯特市区多家餐厅 Manchester",
-            "dates": "11月20日–30日",
-            "offer": "最高三折",
-            "url": "https://confidentials.com/manchester/black-friday-deals-have-landed-on-the-confidentials-app",
-            "source": "Confidentials",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-20T16:25:13.091Z",
-            "lastSeen": "2026-11-27T17:40:14.466Z"
-          },
-          {
             "title": "Bunsik韩式热狗五折（注册会员）",
             "brand": "Bunsik",
             "summary": "注册Bunsik Besties会员后，经典鸡肉热狗或土豆马苏里拉热狗五折，还能攒Corn Coins积分。",
@@ -2642,34 +2548,6 @@
             "interesting": false,
             "ends": "",
             "firstSeen": "2026-11-27T17:40:14.466Z",
-            "lastSeen": "2026-11-27T17:40:14.466Z"
-          },
-          {
-            "title": "Joe & The Juice电子储值卡八折／七五折",
-            "brand": "Joe & The Juice",
-            "summary": "在Joe App购买可兑换5件任意单品的电子卡八折，10件的卡七五折，三明治、果昔、咖啡、抹茶都能用。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月16日–30日",
-            "offer": "八折／七五折",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": false,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-26T17:54:42.061Z",
-            "lastSeen": "2026-11-27T17:40:14.466Z"
-          },
-          {
-            "title": "Tampopo礼品卡八折",
-            "brand": "Tampopo",
-            "summary": "Tampopo亚洲餐厅所有礼品卡八折，可以送人也可以自己用。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月23日–12月1日",
-            "offer": "八折",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": false,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-20T16:25:13.091Z",
             "lastSeen": "2026-11-27T17:40:14.466Z"
           },
           {
@@ -3039,41 +2917,41 @@
         ]
       },
       "Bubble tea & Coffee": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
-          {
-            "title": "Morrisons 超市咖啡厅：App 领一杯免费热饮（部分账户）",
-            "brand": "Morrisons 莫里森超市",
-            "summary": "在 Morrisons App（More Card）里找到免费热饮优惠，购物前先点「Activate」激活，就能在超市咖啡厅免费换一杯热饮。只有部分账户收到，12月10日截止。",
-            "location": "大曼城各家带咖啡厅的 Morrisons 门店（Greater Manchester）",
-            "dates": "即日起至12月10日",
-            "offer": "免费热饮",
-            "url": "https://www.hotukdeals.com/deals/morisson-cafe-free-hot-drink-via-app-slected-accounts-5051663",
-            "source": "hotukdeals",
-            "interesting": true,
-            "ends": "2026-12-10",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
           {
             "title": "麦当劳 App：消费满£1送一杯免费 McCafé 咖啡（部分账户）",
             "brand": "麦当劳 McDonald's",
-            "summary": "在麦当劳 App「Rewards & Offers」里点单，任意食物或饮品满£1，就送一杯普通杯 McCafé 咖啡。只有部分账户有，新帖显示12月8日截止。",
-            "location": "曼城各家麦当劳门店（Manchester）",
-            "dates": "即日起至12月8日",
+            "summary": "在麦当劳 App「Rewards & Offers」里下单，任意食物或饮品满£1就送一杯常规 McCafé 咖啡，只限收到推送的部分账户，12月8日截止。",
+            "location": "大曼彻斯特各门店 Greater Manchester",
+            "dates": "11月25日–12月8日",
             "offer": "满£1送免费咖啡",
             "url": "https://www.hotukdeals.com/deals/nescafe-2-in-1-3-in-1-coffee-6-pouches59p-5048184",
             "source": "hotukdeals",
             "interesting": true,
             "ends": "2026-12-08",
             "firstSeen": "2026-11-26T17:54:42.061Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Morrisons 超市咖啡厅：App 领一杯免费热饮（部分账户）",
+            "brand": "Morrisons",
+            "summary": "11月27日到12月10日在店内购物时，可以在 Morrisons 咖啡厅领一杯免费热饮，只限部分账户。",
+            "location": "大曼彻斯特 Morrisons 门店 Greater Manchester",
+            "dates": "11月27日–12月10日",
+            "offer": "免费热饮",
+            "url": "https://www.hotukdeals.com/deals/morisson-cafe-free-hot-drink-via-app-slected-accounts-5051663",
+            "source": "hotukdeals",
+            "interesting": true,
+            "ends": "2026-12-10",
+            "firstSeen": "2026-11-30T20:31:57.020Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "SPAR 圣诞节当天免费送咖啡（指定门店）",
             "brand": "SPAR",
-            "summary": "12月25日圣诞节当天，全英237家参加活动的 SPAR 门店每人免费送一杯 Costa 或 Philpotts 咖啡，不用买东西。去之前先查一下附近的门店有没有参加。",
-            "location": "大曼城参加活动的 SPAR 门店（Greater Manchester）",
+            "summary": "圣诞节当天去参加活动的 SPAR 门店，可以免费领一杯咖啡。",
+            "location": "大曼彻斯特指定 SPAR 门店 Greater Manchester",
             "dates": "12月25日",
             "offer": "免费咖啡",
             "url": "https://www.hotukdeals.com/deals/free-coffee-spar-christmas-day-5035081",
@@ -3081,7 +2959,7 @@
             "interesting": true,
             "ends": "2026-12-25",
             "firstSeen": "2026-11-26T17:54:42.061Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "NeoTaste 曼城奶茶店专属优惠：最高七折、免费加料",
@@ -3348,26 +3226,82 @@
             "ends": "",
             "firstSeen": "2026-10-31T20:58:42.001Z",
             "lastSeen": "2026-11-02T17:28:43.411Z"
-          },
-          {
-            "title": "Greggs 学生优惠：买三明治套餐送一份烘焙",
-            "brand": "Greggs",
-            "summary": "出示Student Beans ID或有效学生证，买三明治套餐（三明治加冷饮或普通热饮）可以免费拿一个香肠卷、素食卷或芝士洋葱酥等。大杯、加风味和冰饮要另外加钱。",
-            "location": "曼城各Greggs门店 Manchester",
-            "dates": "",
-            "offer": "学生买套餐送一份烘焙",
-            "url": "https://www.greggs.com/legals/promotions-and-offers",
-            "source": "品牌官网",
-            "interesting": false,
-            "ends": "",
-            "firstSeen": "2026-11-01T14:32:50.755Z",
-            "lastSeen": "2026-11-01T14:32:50.755Z"
           }
         ]
       },
       "Supermarket finds": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
+          {
+            "title": "Sainsbury's TTD全黄油百果馅饼半价：Nectar价£1.75",
+            "brand": "Sainsbury's 森宝利",
+            "summary": "Taste the Difference全黄油百果馅饼（Mince Pies）325g用Nectar卡半价，£1.75（原价£3.50），活动到12月31日。",
+            "location": "曼城各Sainsbury's门店，如市中心 Manchester Arndale / Fallowfield",
+            "dates": "即日起至12月31日",
+            "offer": "Nectar会员半价",
+            "url": "https://retailtimes.co.uk/sainsburys-serves-up-festive-sweet-savings-with-nectar-prices/",
+            "source": "Retail Times",
+            "interesting": true,
+            "ends": "2026-12-31",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Sainsbury's自有品牌派对食品买三免一（Nectar价）",
+            "brand": "Sainsbury's 森宝利",
+            "summary": "所有自有品牌冷藏和冷冻派对小食用Nectar卡买3件，最便宜的1件免费，部分门店及网店参加，活动到12月31日，适合圣诞聚会囤货。",
+            "location": "曼城部分Sainsbury's门店及网店",
+            "dates": "11月18日–12月31日",
+            "offer": "买三免一（3 for 2）",
+            "url": "https://retailtimes.co.uk/sainsburys-launches-three-for-two-on-own-brand-party-food-with-nectar-prices/",
+            "source": "Retail Times",
+            "interesting": true,
+            "ends": "2026-12-31",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Sainsbury's TTD潘妮托尼圣诞面包800g Nectar价£9",
+            "brand": "Sainsbury's 森宝利",
+            "summary": "Taste the Difference潘妮托尼（开心果、巧克力榛子、樱桃杏仁口味）800g，Nectar价£9（原价£12），盒装送礼也很合适。",
+            "location": "曼城各Sainsbury's门店",
+            "dates": "即日起至12月31日",
+            "offer": "Nectar会员75折",
+            "url": "https://retailtimes.co.uk/sainsburys-serves-up-festive-sweet-savings-with-nectar-prices/",
+            "source": "Retail Times",
+            "interesting": false,
+            "ends": "2026-12-31",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Lidl本周Pick of the Week：蔬果最高省50%",
+            "brand": "Lidl 历德",
+            "summary": "12月3日（周四）起，Lidl每周蔬果特价Pick of the Week有新一轮，番茄、西葫芦等最高省50%，通常一周后（周三）结束。",
+            "location": "曼城各Lidl门店",
+            "dates": "12月3日–9日",
+            "offer": "最高五折",
+            "url": "https://www.lidl.co.uk/c/store/lidl-plus-offers-current/a10053222",
+            "source": "品牌官网",
+            "interesting": true,
+            "ends": "2026-12-09",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Tesco Walnut Whip巧克力6个装 Clubcard价£3",
+            "brand": "Tesco 乐购",
+            "summary": "Walnut Whip核桃奶油巧克力6个装180g，用Clubcard从£4降到£3，门店和网店都能买，到12月27日。",
+            "location": "曼城各Tesco门店",
+            "dates": "至12月27日",
+            "offer": "Clubcard会员75折",
+            "url": "https://www.hotukdeals.com/deals/walnut-whip-6-pack-180g-clubcard-5000551",
+            "source": "hotukdeals",
+            "interesting": false,
+            "ends": "2026-12-27",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
           {
             "title": "Aldi Super Six蔬果特价：姜、蒜、洋葱59p，红薯1kg 89p",
             "brand": "Aldi 奥乐齐",
@@ -3491,20 +3425,6 @@
             "source": "hotukdeals",
             "interesting": false,
             "ends": "2026-12-28",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "Tesco Quality Street巧克力桶550g Clubcard价£3.50（明天截止）",
-            "brand": "Tesco 乐购",
-            "summary": "Tesco的Quality Street花街巧克力桶550g Clubcard价£3.50，优惠12月1日截止，想买得抓紧。",
-            "location": "大曼彻斯特各Tesco门店 Tesco stores, Greater Manchester",
-            "dates": "12月1日截止",
-            "offer": "Clubcard价£3.50",
-            "url": "https://www.hotukdeals.com/deals/quality-street-chocolate-tub-550g-clubcard-price-5036208",
-            "source": "hotukdeals",
-            "interesting": true,
-            "ends": "2026-12-01",
             "firstSeen": "2026-11-30T20:31:57.020Z",
             "lastSeen": "2026-11-30T20:31:57.020Z"
           },
@@ -4139,20 +4059,6 @@
             "lastSeen": "2026-11-18T16:44:08.712Z"
           },
           {
-            "title": "Tesco迷你丹麦酥5个装 Clubcard价£1.50",
-            "brand": "Tesco 乐购",
-            "summary": "Tesco迷你丹麦酥什锦5个装用Clubcard从£1.95降到£1.50，网店和门店都能买，到11月30日，售完为止。",
-            "location": "大曼彻斯特各Tesco门店 Tesco stores, Greater Manchester",
-            "dates": "11月30日截止",
-            "offer": "Clubcard会员价£1.50（原价£1.95）",
-            "url": "https://www.hotukdeals.com/deals/tesco-mini-danish-pastries-selection-5-pack-clubcard-5037440",
-            "source": "hotukdeals",
-            "interesting": false,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-18T16:44:08.712Z",
-            "lastSeen": "2026-11-18T16:44:08.712Z"
-          },
-          {
             "title": "Tesco Finest英国带脆皮猪肩肉 Clubcard价£3.75/kg（半价还多）",
             "brand": "Tesco 乐购",
             "summary": "Tesco Finest英国猪肩肉（带脆皮）Clubcard会员价每公斤£3.75，比半价还便宜，适合圣诞烤肉。11月18日起生效，有效期到2027年1月6日。",
@@ -4165,54 +4071,152 @@
             "ends": "2027-01-06",
             "firstSeen": "2026-11-17T17:06:25.143Z",
             "lastSeen": "2026-11-17T17:06:25.143Z"
-          },
-          {
-            "title": "Lidl美妆圣诞倒数日历£10（内含24件正装，标称价值£90）",
-            "brand": "Lidl 利德",
-            "summary": "Lidl美妆圣诞倒数日历只要£10，里面有24件正装，标称价值£90，数量有限。",
-            "location": "曼城各Lidl门店 Lidl stores, Greater Manchester",
-            "dates": "",
-            "offer": "£10（标称价值£90）",
-            "url": "https://www.hotukdeals.com/discussions/lidl-beauty-calendar-worth-ps90-24-full-size-quantities-5030271",
-            "source": "hotukdeals",
-            "interesting": true,
-            "ends": "",
-            "firstSeen": "2026-11-13T15:42:37.275Z",
-            "lastSeen": "2026-11-17T17:06:25.143Z"
-          },
-          {
-            "title": "Tesco 2kg Finest土豆、牛油果南瓜等蔬菜Clubcard特价",
-            "brand": "Tesco 乐购",
-            "summary": "Tesco新一轮蔬菜Clubcard价从11月17日起生效，有牛油果南瓜（单个），同期还有2kg Finest All Rounder土豆£1.59。",
-            "location": "曼彻斯特各Tesco门店 Tesco stores, Manchester",
-            "dates": "11月17日起",
-            "offer": "Clubcard会员价",
-            "url": "https://www.hotukdeals.com/deals/tesco-butternut-squash-each-clubcard-price-5034196",
-            "source": "hotukdeals",
-            "interesting": false,
-            "ends": "",
-            "firstSeen": "2026-11-16T17:29:47.021Z",
-            "lastSeen": "2026-11-16T17:29:47.021Z"
-          },
-          {
-            "title": "Tesco经典圆番茄6个装 Clubcard价",
-            "brand": "Tesco 乐购",
-            "summary": "Tesco经典圆番茄6个装有Clubcard会员特价，11月17日起生效，适合日常做饭囤货。",
-            "location": "曼彻斯特各Tesco门店 Tesco stores, Manchester",
-            "dates": "11月17日起",
-            "offer": "Clubcard会员价",
-            "url": "https://www.hotukdeals.com/deals/tesco-classic-round-tomatoes-6-pack-clubcard-price-5033995",
-            "source": "hotukdeals",
-            "interesting": false,
-            "ends": "",
-            "firstSeen": "2026-11-16T17:29:47.021Z",
-            "lastSeen": "2026-11-16T17:29:47.021Z"
           }
         ]
       },
       "Beauty": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
+          {
+            "title": "Boots「明星礼品」：No7九件套护肤礼盒用码ULTIMATESAVE只要£39",
+            "brand": "Boots × No7",
+            "summary": "No7 Ultimate Skincare Collection九件套（含晚霜、精华、妆前乳等）原价£85，在Boots网店结账时输入ULTIMATESAVE只要£39，比半价还便宜，送完即止，免运费，也可以门店自提。另外Boots有学生九折。",
+            "location": "Boots门店自提：阿戴尔购物中心 Manchester Arndale 等",
+            "dates": "送完即止",
+            "offer": "码ULTIMATESAVE：£85→£39（约4.6折）",
+            "url": "https://www.moneysavingexpert.com/deals/boots/",
+            "source": "MoneySavingExpert",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Boots大牌美妆最高65折，用码SAVE5再减5%；礼盒用码PREM25减25%",
+            "brand": "Boots",
+            "summary": "Boots精选大牌美妆最高65折，输入SAVE5可以再减5%；精选大牌礼盒用码PREM25减25%。兰蔻满£50可以加£90换购价值£389.91的Beauty Box（仅限网店，送完即止）。",
+            "location": "",
+            "dates": "进行中",
+            "offer": "最高65折＋额外95折；礼盒75折",
+            "url": "https://www.boots.com/beauty/luxury-beauty-skincare",
+            "source": "品牌官网",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "免费领Maybelline美宝莲Sky High闪钻睫毛膏",
+            "brand": "Maybelline × TopCashback",
+            "summary": "新用户注册TopCashback后买Maybelline Lash Sensational Sky High Diamond睫毛膏，返现后等于免费拿到。",
+            "location": "",
+            "dates": "12月1日发布",
+            "offer": "返现后免费",
+            "url": "https://www.latestfreestuff.co.uk/free-fashion-stuff/free-maybelline-sky-high-sparkle-mascara/",
+            "source": "LatestFreeStuff",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "BeautyPro圣诞日历：免费领面膜＋眼膜，包邮",
+            "brand": "BeautyPro",
+            "summary": "BeautyPro官网圣诞倒数日历第一天送免费片状面膜和眼膜，包邮寄到家。之后每天打开日历还有其他福利。",
+            "location": "",
+            "dates": "12月起（日历每日更新）",
+            "offer": "免费",
+            "url": "https://www.latestfreestuff.co.uk/free-health-and-beauty/free-beautypro-face-mask/",
+            "source": "LatestFreeStuff",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Boots美妆圣诞倒数日历低于半价，用码ADVENT次日达免运费",
+            "brand": "Boots / No7",
+            "summary": "No7 Ultimate Beauty Advent Calendar £180（价值£550.75），No7 Pro Artist 12 Days of Luxe £45（价值£164），Boots 24 Days of Luxe £150（价值£706.99）。精选日历用码ADVENT免费次日达。",
+            "location": "",
+            "dates": "送完即止",
+            "offer": "低于半价；码ADVENT免运费",
+            "url": "https://www.boots.com/christmas/advent-calendars/beauty-advent-calendars",
+            "source": "品牌官网",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Boots网店：雅诗兰黛、Fenty、Liz Earle等大牌六五折",
+            "brand": "Boots",
+            "summary": "Boots网店精选雅诗兰黛、Fenty Beauty、Liz Earle等最高65折，部分大牌护发优惠今天（12月2日）结束。",
+            "location": "",
+            "dates": "12月2日截止",
+            "offer": "最高65折",
+            "url": "https://uk.news.yahoo.com/boots-black-friday-offers-big-153448328.html",
+            "source": "雅虎新闻",
+            "interesting": true,
+            "ends": "2026-12-02",
+            "firstSeen": "2026-11-24T19:07:17.001Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "「美妆背后的科学」专家现场演示",
+            "brand": "Eventbrite活动",
+            "summary": "美妆专家讲解护肤和彩妆背后的科学，现场演示，明天（周四）下午举行。",
+            "location": "曼彻斯特 1 Burton Place, Ellesmere Street（Castlefield附近）",
+            "dates": "12月3日（周四）16:00",
+            "offer": "",
+            "url": "https://www.eventbrite.co.uk/e/the-science-behind-beauty-expert-secrets-live-demonstrations-tickets-2003770507528",
+            "source": "Eventbrite",
+            "interesting": true,
+            "ends": "2026-12-03",
+            "firstSeen": "2026-11-26T17:54:42.061Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "乔尔顿「节日光彩」护肤＋色彩分析体验夜，送两张£20抵用券",
+            "brand": "A Festive Glow",
+            "summary": "乔尔顿节日护肤＋色彩分析体验夜，周四晚举行。",
+            "location": "乔尔顿 Chorlton-cum-Hardy",
+            "dates": "12月3日（周四）18:00",
+            "offer": "送两张£20抵用券",
+            "url": "https://www.eventbrite.co.uk/e/a-festive-glow-skin-colour-experience-tickets-2004446666939",
+            "source": "Eventbrite",
+            "interesting": true,
+            "ends": "2026-12-03",
+            "firstSeen": "2026-11-29T16:32:16.139Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Boots兰蔻礼盒£49（价值£151）",
+            "brand": "Boots × Lancôme 兰蔻",
+            "summary": "兰蔻Ultimate Beauty Icons礼盒在Boots只要£49（价值£151），优惠到12月24日。Advantage会员买精选香水到12月6日还能再减5%。",
+            "location": "Boots门店：阿戴尔购物中心 Manchester Arndale 等",
+            "dates": "12月24日截止",
+            "offer": "约3.2折",
+            "url": "https://www.nationalworld.com/recommended/boots-black-friday-2026-boots-black-friday-deals-boots-beauty-deals-boots-christmas-gifts-black-friday-beauty-offers-lancome-gift-set-clinique-gift-set-boots-led-face-mask-9338870",
+            "source": "NationalWorld",
+            "interesting": true,
+            "ends": "2026-12-24",
+            "firstSeen": "2026-11-24T19:07:17.001Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "Bobbi Brown彩妆大师课（John Lewis Cheadle）",
+            "brand": "Bobbi Brown",
+            "summary": "Bobbi Brown彩妆大师课，在John Lewis Cheadle店举行。",
+            "location": "John Lewis 奇德尔店 Cheadle",
+            "dates": "12月15日（周二）18:00",
+            "offer": "",
+            "url": "https://www.eventbrite.co.uk/e/bobbi-brown-makeup-masterclass-tickets-1996089516477",
+            "source": "Eventbrite",
+            "interesting": false,
+            "ends": "2026-12-15",
+            "firstSeen": "2026-11-26T17:54:42.061Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
           {
             "title": "Boots网络周末：用码SAVE22护肤护发78折，大牌美妆最高65折",
             "brand": "Boots",
@@ -4228,34 +4232,6 @@
             "lastSeen": "2026-11-30T20:31:57.020Z"
           },
           {
-            "title": "Superdrug网络星期一今日限定：香水最高四折，礼盒最高半价",
-            "brand": "Superdrug",
-            "summary": "Superdrug网店「Mega Cyber Monday」今天限定：香水最高省60%，礼盒套装最高半价，护肤省三分之一，彩妆最高七折，韩国护肤最高七五折。仅限网店。",
-            "location": "",
-            "dates": "11月30日当天",
-            "offer": "香水最高四折；礼盒最高半价；护肤省1/3",
-            "url": "https://www.superdrug.com/",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "Superdrug 24天美妆日历£40（价值£160），LED面罩立减£15",
-            "brand": "Superdrug",
-            "summary": "Superdrug 24天美妆倒数日历现价£40（原价£60，内含产品价值£160）。黑五活动持续到12月1日。",
-            "location": "",
-            "dates": "黑五活动至12月1日",
-            "offer": "日历£40（约六七折）",
-            "url": "https://www.superdrug.com/cyber-monday/c/cyber-monday",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-29T16:32:16.139Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
             "title": "Selfridges特拉福德店美妆夜「Beauty Big Night Out」",
             "brand": "Selfridges 塞尔福里奇",
             "summary": "Selfridges特拉福德店美妆区举办美妆夜，可以体验新品、听专家建议并选购礼品。",
@@ -4267,34 +4243,6 @@
             "interesting": true,
             "ends": "2026-12-03",
             "firstSeen": "2026-11-24T19:07:17.001Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "「美妆背后的科学」专家现场演示",
-            "brand": "Rojelle Aesthetic",
-            "summary": "有DJ、饮品和小食，可以看现场演示，还提供个人Aura皮肤检测。",
-            "location": "1 Burton Pl, Ellesmere St, Manchester",
-            "dates": "12月3日 16:00",
-            "offer": "",
-            "url": "https://www.eventbrite.co.uk/e/the-science-behind-beauty-expert-secrets-live-demonstrations-tickets-2003770507528",
-            "source": "Eventbrite",
-            "interesting": false,
-            "ends": "2026-12-03",
-            "firstSeen": "2026-11-26T17:54:42.061Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "乔尔顿「节日光彩」护肤＋色彩分析体验夜，送两张£20抵用券",
-            "brand": "The B Beauty Salon",
-            "summary": "节日护肤和个人色彩分析体验夜。",
-            "location": "乔尔顿 Chorlton，The B Beauty Salon",
-            "dates": "12月3日",
-            "offer": "送两张£20抵用券",
-            "url": "https://www.eventbrite.co.uk/e/a-festive-glow-skin-colour-experience-tickets-2004446666939",
-            "source": "Eventbrite",
-            "interesting": true,
-            "ends": "2026-12-03",
-            "firstSeen": "2026-11-29T16:32:16.139Z",
             "lastSeen": "2026-11-30T20:31:57.020Z"
           },
           {
@@ -4354,48 +4302,6 @@
             "lastSeen": "2026-11-30T20:31:57.020Z"
           },
           {
-            "title": "Superdrug黑五大促延到12月1日：最多省三分之一，香水礼盒最高七折",
-            "brand": "Superdrug",
-            "summary": "Superdrug黑五/网络星期一活动一直做到12月1日（周二），网店和门店都能用。护肤、彩妆、香水、美发和美容电器都有折扣：大牌香水八折，香水礼盒最高七折，部分商品最多省三分之一。",
-            "location": "大曼彻斯特各Superdrug门店（如市中心 Manchester city centre）及网店",
-            "dates": "11月4日–12月1日",
-            "offer": "最多省三分之一；大牌香水八折；香水礼盒最高七折",
-            "url": "https://www.superdrug.com/cyber-monday/c/cyber-monday",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-29T16:32:16.139Z",
-            "lastSeen": "2026-11-29T16:32:16.139Z"
-          },
-          {
-            "title": "Superdrug Revolution彩妆最高五折＋买三付二",
-            "brand": "Superdrug × Revolution Beauty",
-            "summary": "Superdrug黑五彩妆专区里，部分Revolution Beauty产品最高五折，另有部分买三付二（例如Glass Fix定妆喷雾折后£7.19）。门店和网店都参加。",
-            "location": "大曼彻斯特各Superdrug门店及网店",
-            "dates": "截至12月1日",
-            "offer": "最高五折；部分买三付二",
-            "url": "https://www.superdrug.com/black-friday-cosmetics-deals/c/black-friday-cosmetics-deals",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-29T16:32:16.139Z",
-            "lastSeen": "2026-11-29T16:32:16.139Z"
-          },
-          {
-            "title": "Superdrug网店限定：韩妆最高六折，CeraVe用码再减10%",
-            "brand": "Superdrug（Medicube、Beauty of Joseon、CeraVe）",
-            "summary": "Superdrug网店限定黑五优惠：部分韩妆最高六折，比如Medicube Zero Pore Pad 2.0折后£10.73，朝鲜美女Beauty of Joseon眼膜£10.19。CeraVe用折扣码CERAVE10可再减10%。",
-            "location": "",
-            "dates": "截至12月1日",
-            "offer": "最高六折；折扣码CERAVE10再减10%",
-            "url": "https://www.superdrug.com/black-friday-online-only-deals/c/black-friday-online-only",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-29T16:32:16.139Z",
-            "lastSeen": "2026-11-29T16:32:16.139Z"
-          },
-          {
             "title": "Dermalogica护肤入门体验（John Lewis Cheadle）",
             "brand": "Dermalogica德美乐嘉",
             "summary": "Eventbrite上的Manchester美妆活动列表显示，12月11日在Cheadle的Wilmslow Road有Dermalogica专场介绍活动，帮你了解自己的肤质和这个品牌的产品。",
@@ -4410,20 +4316,6 @@
             "lastSeen": "2026-11-29T16:32:16.139Z"
           },
           {
-            "title": "Bobbi Brown彩妆大师课（John Lewis Cheadle）",
-            "brand": "Bobbi Brown芭比波朗",
-            "summary": "John Lewis Cheadle店的Bobbi Brown彩妆大师课，12月15日（周二）晚6点，活动还没结束。",
-            "location": "奇德尔 John Lewis Cheadle",
-            "dates": "12月15日 18:00",
-            "offer": "",
-            "url": "https://www.eventbrite.co.uk/e/bobbi-brown-makeup-masterclass-tickets-1996089516477",
-            "source": "Eventbrite",
-            "interesting": false,
-            "ends": "2026-12-15",
-            "firstSeen": "2026-11-26T17:54:42.061Z",
-            "lastSeen": "2026-11-29T16:32:16.139Z"
-          },
-          {
             "title": "No7网店网络星期一：部分彩妆护肤五折",
             "brand": "No7（Boots自有品牌）",
             "summary": "No7官网网络星期一专区部分产品五折，例如Restore & Renew SPF30粉底液从£21.95降到£13.17，Lash Impact防水睫毛膏£8.97；另有最高六折专区。",
@@ -4434,20 +4326,6 @@
             "source": "品牌官网",
             "interesting": true,
             "ends": "",
-            "firstSeen": "2026-11-28T16:25:56.038Z",
-            "lastSeen": "2026-11-28T16:25:56.038Z"
-          },
-          {
-            "title": "e.l.f.网络星期一：满£30免费送一支唇彩",
-            "brand": "e.l.f. Cosmetics",
-            "summary": "e.l.f.英国官网网络星期一（11月30日）期间满£30可免费挑一支唇彩，结账时不用输码，另有彩妆护肤折扣和免运费。",
-            "location": "",
-            "dates": "11月30日网络星期一",
-            "offer": "满£30送唇彩",
-            "url": "https://www.elfcosmetics.co.uk/pages/cyber-monday-deals",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-11-30",
             "firstSeen": "2026-11-28T16:25:56.038Z",
             "lastSeen": "2026-11-28T16:25:56.038Z"
           },
@@ -4634,48 +4512,6 @@
             "lastSeen": "2026-11-26T17:54:42.061Z"
           },
           {
-            "title": "Space NK黑五：精选品牌最高七折（门店也有）",
-            "brand": "Space NK",
-            "summary": "Space NK黑五活动所有顾客都能参加，精选品牌七五折或八折，部分品牌最高七折（如Olaplex七折，K18和Gisou七五折）。网店、App和门店都能用，特拉福德中心有门店。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月23日–30日",
-            "offer": "最高七折",
-            "url": "https://help.spacenk.com/hc/en-us/articles/39898215580445-BLACK-FRIDAY-UP-TO-30-OFF-Available-to-all-customers",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-24T19:07:17.001Z",
-            "lastSeen": "2026-11-24T19:07:17.001Z"
-          },
-          {
-            "title": "Boots网店：雅诗兰黛、Fenty、Liz Earle等大牌六五折",
-            "brand": "Boots",
-            "summary": "Boots网店精选大牌美妆和高端护发六五折，比如雅诗兰黛Double Wear粉底液£25.68，Fenty Gloss Bomb唇釉£14.30，Liz Earle洁面套装£13。MAC礼盒不到半价，Shark LED面罩便宜£70。",
-            "location": "",
-            "dates": "11月20日–12月2日（仅限网店）",
-            "offer": "六五折",
-            "url": "https://uk.news.yahoo.com/boots-black-friday-offers-big-153448328.html",
-            "source": "Yahoo新闻 / Oxford Mail",
-            "interesting": true,
-            "ends": "2026-12-02",
-            "firstSeen": "2026-11-24T19:07:17.001Z",
-            "lastSeen": "2026-11-24T19:07:17.001Z"
-          },
-          {
-            "title": "Boots兰蔻礼盒£49（价值£151）",
-            "brand": "Boots / 兰蔻 Lancôme",
-            "summary": "Boots黑五礼盒，£49就能买到价值£151的兰蔻产品；Gucci Guilty女士香水50ml从£105降到£49。适合买圣诞礼物。",
-            "location": "Boots各门店及网店（如阿戴尔 Arndale）",
-            "dates": "12月24日截止",
-            "offer": "约三二折",
-            "url": "https://www.nationalworld.com/recommended/boots-black-friday-2026-boots-black-friday-deals-boots-beauty-deals-boots-christmas-gifts-black-friday-beauty-offers-lancome-gift-set-clinique-gift-set-boots-led-face-mask-9338870",
-            "source": "NationalWorld",
-            "interesting": true,
-            "ends": "2026-12-24",
-            "firstSeen": "2026-11-24T19:07:17.001Z",
-            "lastSeen": "2026-11-24T19:07:17.001Z"
-          },
-          {
             "title": "免费领Ghost「Lunar Goddess」香水",
             "brand": "Ghost",
             "summary": "Ghost送新款香水Lunar Goddess，在LatestFreeStuff页面点「GET FREEBIE」按步骤领取，数量有限，先到先得。",
@@ -4688,20 +4524,6 @@
             "ends": "",
             "firstSeen": "2026-11-24T19:07:17.001Z",
             "lastSeen": "2026-11-24T19:07:17.001Z"
-          },
-          {
-            "title": "Selfridges黑五：Unlocked会员美妆和礼品最高七折",
-            "brand": "Selfridges 塞尔福里奇",
-            "summary": "Selfridges黑五美妆和礼品活动11月23日（今天）开始，Unlocked会员最高七折，一直到11月30日。曼城的Exchange Square店和特拉福德中心店都有美妆柜台。",
-            "location": "塞尔福里奇 Selfridges Exchange Square / 特拉福德中心 Trafford Centre",
-            "dates": "11月23日–30日",
-            "offer": "会员最高七折",
-            "url": "https://reallyree.com/black-friday-beauty-offers-page/",
-            "source": "美妆博客 ReallyRee",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-23T19:30:41.813Z",
-            "lastSeen": "2026-11-23T19:30:41.813Z"
           },
           {
             "title": "Charlotte Tilbury黑五：部分产品最高五折＋买一送一",
@@ -4774,34 +4596,6 @@
             "lastSeen": "2026-11-23T19:30:41.813Z"
           },
           {
-            "title": "MERIT黑五：全场八折，满£125七五折，每单送化妆包",
-            "brand": "MERIT",
-            "summary": "MERIT官网全场八折，满£125七五折，每单都送一个品牌化妆包，活动11月23日到30日。",
-            "location": "",
-            "dates": "11月23日–30日",
-            "offer": "八折／满£125七五折＋送包",
-            "url": "https://reallyree.com/black-friday-beauty-offers-page/",
-            "source": "美妆博客 ReallyRee",
-            "interesting": false,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-23T19:30:41.813Z",
-            "lastSeen": "2026-11-23T19:30:41.813Z"
-          },
-          {
-            "title": "Pureseoul韩妆店黑五：最高七折＋会员满额送礼（特拉福德中心）",
-            "brand": "Pureseoul",
-            "summary": "特拉福德中心的韩国美妆店Pureseoul做黑五活动。11月20日–26日全场八五折，会员消费满£100送礼物；11月27日–30日全场最高七折，会员满£100或£150以上送专属礼物。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月20日–30日（27日–30日最高七折）",
-            "offer": "全场八五折，27日起最高七折，会员满额送礼",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-22T15:42:38.327Z",
-            "lastSeen": "2026-11-22T15:42:38.327Z"
-          },
-          {
             "title": "Boots黑五：Clinique护肤套装£65（价值£197）＋Showstopper美妆礼盒£90（价值£445）",
             "brand": "Boots × Clinique 倩碧",
             "summary": "在Boots买满£20指定倩碧产品，就能用£65加购Clinique Complete Routine套装（价值£197），送完即止。Boots Showstopper美妆礼盒£90（价值£445.48）。网购美容电器用折扣码EBSAVE10再打九折。",
@@ -4844,34 +4638,6 @@
             "lastSeen": "2026-11-20T16:25:13.091Z"
           },
           {
-            "title": "Superdrug黑五护肤专场：洁面、面霜和部分精华有优惠",
-            "brand": "Superdrug",
-            "summary": "Superdrug黑五护肤优惠11月4日至12月1日，网店和门店都能用，洁面、面霜和部分精华参加。曼城市中心阿戴尔购物中心有门店。",
-            "location": "Superdrug门店，例如阿戴尔购物中心 Manchester Arndale",
-            "dates": "11月4日–12月1日",
-            "offer": "黑五护肤折扣（不同产品力度不同）",
-            "url": "https://www.superdrug.com/black-friday-skincare-deals/c/black-friday-skincare",
-            "source": "品牌官网",
-            "interesting": false,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-19T16:50:17.883Z",
-            "lastSeen": "2026-11-19T16:50:17.883Z"
-          },
-          {
-            "title": "Superdrug黑五彩妆专场：粉底、遮瑕、睫毛膏、眼影",
-            "brand": "Superdrug",
-            "summary": "Superdrug黑五彩妆优惠11月4日至12月1日，网店和门店都能用，部分粉底、遮瑕、睫毛膏和眼影参加。",
-            "location": "Superdrug门店，例如阿戴尔购物中心 Manchester Arndale",
-            "dates": "11月4日–12月1日",
-            "offer": "黑五彩妆折扣（不同产品力度不同）",
-            "url": "https://www.superdrug.com/black-friday-cosmetics-deals/c/black-friday-cosmetics-deals",
-            "source": "品牌官网",
-            "interesting": false,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-19T16:50:17.883Z",
-            "lastSeen": "2026-11-19T16:50:17.883Z"
-          },
-          {
             "title": "免费领雅诗兰黛 Glimmer 香水小样",
             "brand": "雅诗兰黛 Estée Lauder",
             "summary": "免费小样网站 Freestuff.co.uk 11月18日更新的香水小样页面上有雅诗兰黛 Glimmer 和万宝龙 Montblanc Explorer 免费小样，网上申请，寄到家里。",
@@ -4884,20 +4650,6 @@
             "ends": "",
             "firstSeen": "2026-11-19T16:50:17.883Z",
             "lastSeen": "2026-11-19T16:50:17.883Z"
-          },
-          {
-            "title": "Superdrug黑五香水最高四折（省60%）",
-            "brand": "Superdrug",
-            "summary": "Superdrug黑五香水专场：部分女香、男香和香水礼盒最高省60%，比如Ariana Grande Cloud 50ml现价£20。线上和门店都能买，卖完为止。",
-            "location": "Superdrug各门店，如阿戴尔购物中心 Manchester Arndale",
-            "dates": "11月4日–12月1日",
-            "offer": "最高省60%",
-            "url": "https://www.superdrug.com/black-friday-fragrance-deals/c/black-friday-fragrance-deals",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-18T16:44:08.712Z",
-            "lastSeen": "2026-11-18T16:44:08.712Z"
           },
           {
             "title": "免费领Sensai护唇膏",
@@ -4925,34 +4677,6 @@
             "interesting": true,
             "ends": "2027-01-04",
             "firstSeen": "2026-11-07T14:23:16.420Z",
-            "lastSeen": "2026-11-18T16:44:08.712Z"
-          },
-          {
-            "title": "Superdrug黑五：Collection彩妆半价",
-            "brand": "Superdrug / Collection",
-            "summary": "Superdrug黑五期间，部分Collection彩妆半价，比如唇颊两用染唇液£2.79（原价£3.99）。",
-            "location": "Superdrug各门店，如阿戴尔购物中心 Manchester Arndale",
-            "dates": "黑五活动到12月1日",
-            "offer": "半价",
-            "url": "https://www.superdrug.com/",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-18T16:44:08.712Z",
-            "lastSeen": "2026-11-18T16:44:08.712Z"
-          },
-          {
-            "title": "Superdrug自有护肤和身体护理第二件半价，Vitamin E系列八折",
-            "brand": "Superdrug",
-            "summary": "Superdrug黑五：部分自有护肤和身体护理产品第二件半价，部分Vitamin E系列（身体霜、洁面、喷雾等）八折，两个优惠可以叠加。",
-            "location": "Superdrug各门店，如阿戴尔购物中心 Manchester Arndale",
-            "dates": "11月4日–12月1日",
-            "offer": "第二件半价；八折",
-            "url": "https://www.superdrug.com/black-friday-beauty-deals/c/black-friday-beauty-deals",
-            "source": "品牌官网",
-            "interesting": false,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-18T16:44:08.712Z",
             "lastSeen": "2026-11-18T16:44:08.712Z"
           },
           {
@@ -5056,13 +4780,27 @@
         ]
       },
       "Fashion": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
+          {
+            "title": "Lovisa 特拉福德中心免费打耳洞派对（12月4–6日、18–20日）",
+            "brand": "Lovisa",
+            "summary": "Lovisa 特拉福德中心店举办打耳洞派对，活动日免费打耳洞，还送小礼品。12月有两轮：4–6日和18–20日。",
+            "location": "特拉福德中心 Trafford Centre",
+            "dates": "12月4日–6日，12月18日–20日",
+            "offer": "免费打耳洞＋送小礼品",
+            "url": "https://traffordcentre.co.uk/christmas",
+            "source": "特拉福德中心官网",
+            "interesting": true,
+            "ends": "2026-12-20",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
           {
             "title": "Mellow Clo 年度样品特卖（12月4日–6日，北区 Hanover St）",
             "brand": "Mellow Clo",
-            "summary": "曼城本地户外服饰品牌 Mellow Clo 办年度样品特卖，有人气经典款，也有从没公开发售过的样品，都打折卖。周五、周六 10:00–18:00，周日 12:00–16:00。去年人很多，最好早点去。",
-            "location": "Altogether Otherwise, 6-10 Hanover St, 北区 Northern Quarter M4 4BB",
+            "summary": "曼城本地户外服饰品牌 Mellow Clo 年度样品特卖，有人气款，也有从没公开卖过的样品，都打折出售。",
+            "location": "北区 Northern Quarter，Altogether Otherwise, 6-10 Hanover St",
             "dates": "12月4日–6日",
             "offer": "样品折扣价",
             "url": "https://www.manchestersfinest.com/events/mellow-clos-annual-sample-sale/",
@@ -5070,54 +4808,12 @@
             "interesting": true,
             "ends": "2026-12-06",
             "firstSeen": "2026-11-30T20:31:57.020Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "Tommy Hilfiger 特拉福德中心黑五六折（11月16日–30日）",
-            "brand": "Tommy Hilfiger",
-            "summary": "特拉福德中心 Tommy Hilfiger 黑五活动，11月16日–30日打六折。今天是最后一天。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月16日–30日",
-            "offer": "六折",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-20T16:25:13.091Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "F.Hinds 特拉福德中心黑五：首饰半价（至11月30日）",
-            "brand": "F.Hinds",
-            "summary": "F.Hinds 黑五活动：只要在店里消费，就能半价买首饰，11月30日截止。今天是最后一天。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月19日–30日",
-            "offer": "首饰半价",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-27T17:40:14.466Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "H.Samuel 特拉福德中心黑五：全场最高八折（至12月1日）",
-            "brand": "H.Samuel",
-            "summary": "H.Samuel 黑五全场最高八折，11月12日开始，到12月1日结束。",
-            "location": "特拉福德中心 Trafford Centre",
-            "dates": "11月12日–12月1日",
-            "offer": "最高八折",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "特拉福德中心官网",
-            "interesting": false,
-            "ends": "2026-12-01",
-            "firstSeen": "2026-11-29T16:32:16.139Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "Collector's Club 古着/Archive 休闲服饰特卖（12月6日，维多利亚浴场）",
-            "brand": "Collector's Club（Known Source）",
-            "summary": "Archive 休闲服饰特卖兼体验活动，12月6日（周日）在维多利亚浴场举办。",
+            "brand": "Collector's Club",
+            "summary": "Archive 休闲服饰和古着的特卖活动，只办一天。",
             "location": "维多利亚浴场 Victoria Baths",
             "dates": "12月6日",
             "offer": "",
@@ -5126,12 +4822,12 @@
             "interesting": true,
             "ends": "2026-12-06",
             "firstSeen": "2026-11-11T15:38:59.700Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "The Manchester Wardrobe 衣橱特卖会（12月6日，Castlefield）",
             "brand": "The Manchester Wardrobe",
-            "summary": "12月6日在 Castlefield 办二手衣橱特卖会。",
+            "summary": "Castlefield 的二手/衣橱服饰特卖会，只办一天。",
             "location": "卡斯尔菲尔德 Castlefield",
             "dates": "12月6日",
             "offer": "",
@@ -5140,26 +4836,26 @@
             "interesting": true,
             "ends": "2026-12-06",
             "firstSeen": "2026-11-27T17:40:14.466Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "Blue Rinse 古着清仓公斤特卖 £15/公斤（12月12日）",
-            "brand": "Blue Rinse",
-            "summary": "Blue Rinse 古着清仓，按公斤卖，每公斤 £15，地点在 Sacha's Hotel。",
-            "location": "Sacha's Hotel, 皮卡迪利 Piccadilly",
-            "dates": "12月12日",
-            "offer": "£15/公斤",
+            "brand": "Blue Rinse Vintage",
+            "summary": "Blue Rinse 古着清仓，按公斤卖，每公斤£15，免费入场。",
+            "location": "Britannia Sachas Hotel 曼城市中心",
+            "dates": "12月12日 11:00起",
+            "offer": "£15/公斤，免费入场",
             "url": "https://www.eventbrite.co.uk/e/blue-rinse-vintage-clearance-kilo-sale-15-per-kilo-sachas-hotel-tickets-1980371382114?aff=ebdssbdestsearch",
             "source": "Eventbrite",
             "interesting": true,
             "ends": "2026-12-12",
             "firstSeen": "2026-11-16T17:29:47.021Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "CATCH 90s/Y2K 古着市集＋换衣活动（12月13日，Hulme）",
-            "brand": "CATCH",
-            "summary": "90年代和 Y2K 风格的古着市集，还有换衣活动，12月13日在 Hulme。",
+            "brand": "CATCH Market",
+            "summary": "90年代和Y2K风格的古着市集，现场还有换衣活动。",
             "location": "休姆 Hulme",
             "dates": "12月13日",
             "offer": "",
@@ -5168,7 +4864,35 @@
             "interesting": true,
             "ends": "2026-12-13",
             "firstSeen": "2026-11-15T14:59:28.131Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "H.Samuel 特拉福德中心圣诞：满£500送实验室培育钻戒",
+            "brand": "H.Samuel",
+            "summary": "圣诞活动期间买指定钻戒满£500，送一枚实验室培育钻石戒指。",
+            "location": "特拉福德中心 Trafford Centre",
+            "dates": "圣诞季",
+            "offer": "满£500送培育钻戒",
+            "url": "https://traffordcentre.co.uk/christmas",
+            "source": "特拉福德中心官网",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-12-02T05:02:02.355Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
+          },
+          {
+            "title": "AllSaints 阿戴尔店：折扣区最低四折，买3件再减10%",
+            "brand": "AllSaints",
+            "summary": "AllSaints 阿戴尔店折扣区最低四折，买3件还能再减10%。",
+            "location": "阿戴尔购物中心 Manchester Arndale",
+            "dates": "",
+            "offer": "最低四折，买3件再减10%",
+            "url": "https://www.allsaints.com/stores/united-kingdom/manchester/allsaints-manchester-arndale",
+            "source": "品牌官网",
+            "interesting": true,
+            "ends": "",
+            "firstSeen": "2026-10-31T20:58:42.001Z",
+            "lastSeen": "2026-12-02T05:02:02.355Z"
           },
           {
             "title": "Vintage Folk 仓库特卖（11月28日起，Piccadilly）",
@@ -5463,54 +5187,12 @@
             "ends": "",
             "firstSeen": "2026-11-05T15:50:21.688Z",
             "lastSeen": "2026-11-05T15:50:21.688Z"
-          },
-          {
-            "title": "AllSaints 阿戴尔店：折扣区最低四折，买3件再减10%",
-            "brand": "AllSaints",
-            "summary": "AllSaints 阿戴尔店折扣区商品最低四折，买3件再减10%。",
-            "location": "阿戴尔购物中心 Manchester Arndale",
-            "dates": "",
-            "offer": "最低四折，买3件再减10%",
-            "url": "https://www.allsaints.com/stores/united-kingdom/manchester/allsaints-manchester-arndale",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "",
-            "firstSeen": "2026-10-31T20:58:42.001Z",
-            "lastSeen": "2026-11-03T15:29:55.060Z"
           }
         ]
       },
       "Toys & Collectibles": {
-        "fetchedAt": "2026-11-30T20:31:57.020Z",
+        "fetchedAt": "2026-12-02T05:02:02.355Z",
         "findings": [
-          {
-            "title": "名创优品Trafford Centre店黑五五折",
-            "brand": "名创优品 Miniso",
-            "summary": "Trafford Centre的名创优品黑五全店五折（部分商品除外），11月27日至30日，今天是最后一天。",
-            "location": "特拉福德购物中心 Trafford Centre",
-            "dates": "11月27日–30日",
-            "offer": "五折（部分除外）",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-20T16:25:13.091Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
-          {
-            "title": "KENJI黑五：精选毛绒£5＋盲盒买一送一",
-            "brand": "KENJI",
-            "summary": "Trafford Centre的KENJI黑五活动：精选毛绒公仔每只£5；精选盲盒买一送一（较便宜的一件免费），今天最后一天。",
-            "location": "特拉福德购物中心 Trafford Centre",
-            "dates": "11月27日–30日",
-            "offer": "毛绒£5／盲盒买一送一",
-            "url": "https://traffordcentre.co.uk/black-friday",
-            "source": "品牌官网",
-            "interesting": true,
-            "ends": "2026-11-30",
-            "firstSeen": "2026-11-20T16:25:13.091Z",
-            "lastSeen": "2026-11-30T20:31:57.020Z"
-          },
           {
             "title": "泡泡玛特Trafford Centre店黑五：精选商品五折+满额送礼",
             "brand": "泡泡玛特 Pop Mart",
@@ -5622,18 +5304,6 @@
             "ends": "",
             "firstSeen": "2026-11-04T15:48:26.033Z",
             "lastSeen": "2026-11-06T15:25:10.777Z"
-          },
-          {
-            "title": "Forbidden Planet万圣活动最后一天：买Loungefly送免费徽章",
-            "brand": "Forbidden Planet 禁忌星球 × Loungefly",
-            "summary": "Spooktacular活动今天（10月31日）结束：门店买任意Loungefly产品送免费Kpop Demon Hunter Loungefly徽章，送完即止；穿万圣装全天八折；Loungefly会员可购买限定款Corpse Bride包。",
-            "location": "北角 Northern Quarter，Forbidden Planet Manchester, 65-67 Oldham St, M1 1JR",
-            "dates": "10月30日–31日（今天17:00截止）",
-            "offer": "买Loungefly送徽章；穿万圣装八折；会员限定包",
-            "url": "https://forbiddenplanet.co.uk/event/spooktacular-2026/",
-            "source": "品牌官网",
-            "interesting": true,
-            "firstSeen": "2026-10-31T20:58:42.001Z"
           }
         ]
       }
